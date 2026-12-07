@@ -1,0 +1,28 @@
+{
+  "slug": "asaas-pixsplit-reten-o-fiscal-auditor",
+  "name": "Asaas PixSplit & Retenção Fiscal Auditor",
+  "platform": "asaas",
+  "niche": "Asaas & Flapp Store (flappstore.asaas.com) • Automação de Split de Pagamentos e Impostos",
+  "pitch_summary": "Automatiza o split dinâmico de comissões líquido de taxas MDR/antecipação no Asaas e calcula retenções federais (ISS, IRRF, CSLL, PIS, COFINS) em NFS-e emitidas via API.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "calcular_split_liquido",
+    "auditar_retencoes_fiscais",
+    "sincronizar_webhook_asaas"
+  ],
+  "sample_payload": {
+    "valor_bruto": 2500.0,
+    "taxa_asaas_percentual": 1.99,
+    "antecipacao_solicitada": true,
+    "aliquota_iss_municipio": 5.0,
+    "reter_impostos_federais": true,
+    "wallet_destino_id": "wal_998877665544"
+  },
+  "scopes": [
+    "payments:read",
+    "payments:write",
+    "transfers:write",
+    "webhooks:manage"
+  ],
+  "payment_url": "https://buy.stripe.com/5kQ9AV53XbSq6G86g39N50Y"
+}
